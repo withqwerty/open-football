@@ -44,6 +44,7 @@ One honest gap worth naming: genuinely open event or tracking data from Africa, 
 
 ## Results and fixtures
 
+- [Football & Basketball Results (Jingbifen)](https://github.com/marksixdata/football-basketball-results) - Football results for 50 competitions and basketball results for 4 leagues, with English and Chinese team names, kickoff times and half-time scores in CSV, updated daily. CC BY 4.0.
 - [football-data.co.uk](https://www.football-data.co.uk/) - Results, match stats, and opening/closing betting odds in CSV/Excel across ~25 leagues, updated weekly.
 - [footballcsv](https://github.com/footballcsv) - League results in clean, public-domain CSV across England, Spain, Germany, Austria, MLS and more. CC0.
 - [football.json (openfootball)](https://github.com/openfootball/football.json) - Public-domain fixtures and results in JSON for the major European leagues, 2010/11 onward. CC0.
